@@ -12,6 +12,8 @@
 
 🔗 **Live demo:** [q-bocada.vercel.app](https://q-bocada.vercel.app)
 
+🎓 **School project** for the Systems Development technical course at Etec Prof. Carmine Biagio Tundisi (Atibaia/SP).
+
 ## ✅ Features
 
 - [x] Login page with show/hide password
